@@ -1,11 +1,37 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <title>Tommy Rigault</title>
-</head>
-<body>
-  <h1>Bienvenue sur mon site</h1>
-  <p>Ce site est en construction.</p>
-</body>
-</html>
+---
+layout: default
+title: Expert et formateur Microsoft
+---
+<section class="hero">
+<div>
+<h1>Des outils Excel qui font gagner du temps et clarifient vos chiffres</h1>
+<p class="lead">Je suis Tommy Rigault, expert et formateur Microsoft. Je conçois des outils de pilotage sur mesure, j’automatise vos tâches et vos processus, et je forme vos équipes à Excel, VBA, Power Query et Power Automate.</p>
+<p class="actions"><a class="btn" href="{{ site.rdv_url }}">Prendre rendez-vous</a><a class="btn ghost" href="/contact/">Me contacter</a></p>
+</div>
+<div class="sheet" aria-hidden="true">
+<div class="fx"><b>D4</b><span>=C4/B4-1</span></div>
+<table>
+<tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+<tr><td>1</td><td>Mois</td><td>Prévu</td><td>Réalisé</td><td>Écart</td></tr>
+<tr><td>2</td><td>Sept.</td><td>42 000</td><td>43 100</td><td>+2,6 %</td></tr>
+<tr><td>3</td><td>Oct.</td><td>45 000</td><td>44 200</td><td>−1,8 %</td></tr>
+<tr><td>4</td><td>Nov.</td><td>48 000</td><td>50 300</td><td class="sel">+4,8 %</td></tr>
+</table>
+</div>
+</section>
+<h2>Mes services</h2>
+<div class="grid">
+<a href="/services/outils-de-pilotage/"><h3>Création d’outils de pilotage</h3><p>Tableaux de bord et suivi d’indicateurs adaptés à votre activité.</p></a>
+<a href="/services/automatisation-excel/"><h3>Automatisation de tâches Excel</h3><p>Gagnez du temps sur les tâches répétitives, avec VBA et Power Query.</p></a>
+<a href="/services/automatisation-processus/"><h3>Automatisation de processus métier</h3><p>Des processus complets automatisés avec Excel VBA et Power Automate.</p></a>
+<a href="/services/business-plan/"><h3>Modélisation de business plan</h3><p>Un modèle financier clair, que vous pouvez faire évoluer vous-même.</p></a>
+<a href="/services/formation/"><h3>Formation</h3><p>Des formations à Excel, VBA, Power Query et Power Automate, pour vos équipes ou en individuel.</p></a>
+<a href="/services/conseil/"><h3>Conseil</h3><p>Un regard d’expert sur vos fichiers, vos outils et vos méthodes.</p></a>
+</div>
+<h2>Démonstrations</h2>
+<p>Découvrez des exemples d’outils que j’ai créés, avec ce qu’ils apportent au quotidien.</p>
+<p><a class="btn ghost" href="/demonstrations/">Voir les démonstrations</a></p>
+<h2>Ils m’ont fait confiance</h2>
+<blockquote class="quote">Avis client à venir : remplacez ce texte par un témoignage réel. <br><strong>Prénom Nom, fonction, entreprise</strong></blockquote>
+<blockquote class="quote">Un second avis, ou le logo d’une entreprise cliente. <br><strong>Prénom Nom, fonction, entreprise</strong></blockquote>
+{% include cta.html %}

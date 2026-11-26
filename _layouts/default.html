@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="/">{{ site.title }}</a>
+<nav><a href="/">Accueil</a><a href="/a-propos/">À propos</a><a href="/competences/">Compétences</a><a href="/services/">Services</a><a href="/demonstrations/">Démonstrations</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+<a class="btn" href="{{ site.rdv_url }}">Prendre rendez-vous</a>
+</div></header>
+<main class="wrap">{{ content }}</main>
+<footer><div class="wrap">© {{ 'now' | date: "%Y" }} {{ site.title }}, expert et formateur Microsoft.</div></footer>
+</body>
+</html>
